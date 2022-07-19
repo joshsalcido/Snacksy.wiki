@@ -5,7 +5,7 @@
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| profile_pic     | varchar   | not null              |
+| profile_pic     | varchar   |                       |
 | first_name      | varchar   | not null              |
 | last_name       | varchar   | not null              |
 | user_name       | varchar   | not null              |
