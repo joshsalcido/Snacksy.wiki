@@ -44,6 +44,16 @@ As a logged-in user, I want to be able to log out of Snacksy
 > *  When I click on the ‘Leave a Review’ button next to an Individual Snack I want the log in page to pop up so that I can log in or sign up.
 
 ## Shopping Cart
+Once I log in or sign up I want to:
+> * Have access to a shopping cart and see a shopping cart icon next to my profile icon
+
+When I click on my Shopping cart icon:
+> * I want to be taken to my Shopping cart page where I can see all my items that I added
+
+When Im inside my Shopping Cart I want to be able to:
+>* Increase the quantity of any cart items
+> * Delete any cart items
+> > * If I have no cart items added yet I want my Shopping cart to display a message letting me know my cart is empty. 
 
 ## Reviews
 
