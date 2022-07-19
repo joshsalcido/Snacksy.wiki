@@ -56,5 +56,20 @@ When Im inside my Shopping Cart I want to be able to:
 > > * If I have no cart items added yet I want my Shopping cart to display a message letting me know my cart is empty. 
 
 ## Reviews
+### Create Reviews
+AS a logged-in user, when I’m on an individual snack page:
+* If I’m not the seller of the snack, I want to add a review to said snack, so that I can share my opinion with others
+
+### View Reviews
+As a logged in user, when I’m on an individual snack page:
+* I want to be able to see all reviews for that specific snack, so that I can view other users’ opinions about that snack
+
+### Update Reviews
+As a logged-in user, when I’m on an individual snack page:
+* If I’m not the seller of the snack, I can edit any existing reviews I created for that snack
+
+### Delete Reviews
+As a logged-in user, when I’m on an individual snack page:
+* If I’m not the seller of the snack, I can delete any reviews I created for that snack
 
 ## Search
