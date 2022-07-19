@@ -25,6 +25,24 @@ As a logged-in user, I want to be able to log out of Snacksy
 
 ## Snacks
 
+### All Snacks
+* As a Non-Logged in User or a Logged in User I want to be able to:
+> * View and browse all snacks Snacksy has to offer on the home page and click on them
+
+### Individual Snack
+* As a Non-Logged in User or a Logged in User I want to be able to:
+> * View a more detailed description of the snack, the reviews on the snack and an ‘Add to Cart’ button alongside it once I click on an individual Snack
+* As a Logged-in User I want to be able to:
+> * Add a Snack to my shopping list when I click on the ‘Add to Cart’ button in the individual snack page
+> * Leave a review on a Snack
+> * Be able to create my own Snack listing
+>  *  View all my created snack listings in my profile page
+> * Edit my Snacks
+> * Delete my Snacks
+* As a Non-Logged in User:
+> *  When I click on the ‘Add to Cart’ button next to an Individual Snack I want the log in page to pop up so that I can log in or sign up.
+> *  When I click on the ‘Leave a Review’ button next to an Individual Snack I want the log in page to pop up so that I can log in or sign up.
+
 ## Shopping Cart
 
 ## Reviews
