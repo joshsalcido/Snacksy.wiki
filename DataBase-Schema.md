@@ -26,8 +26,8 @@
 | created_at  | timestamp |                       |
 | updatedAt   | timestamp |                       |
 
-- ```user_id``` references ```Users``` table
-- ```snack_id``` references ```Snacks``` table
+- ```user_id``` references the ```Users``` table
+- ```snack_id``` references the ```Snacks``` table
 
 ## Shopping Cart 
 
