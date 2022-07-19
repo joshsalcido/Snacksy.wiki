@@ -73,3 +73,6 @@ As a logged-in user, when I’m on an individual snack page:
 * If I’m not the seller of the snack, I can delete any reviews I created for that snack
 
 ## Search
+
+As a non-logged in User or a logged in User:
+> * I want to be able to search for any snack or key word in the search bar and view a snack page with only the snacks associated with my search
