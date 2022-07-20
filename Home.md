@@ -16,3 +16,6 @@ Application's state
 
 ## [Frontend Routes](https://github.com/joshsalcido/Snacksy/wiki/Frontend-Routes)
 Frontend routes document
+
+## [API Documentation](https://github.com/joshsalcido/Snacksy/wiki/API-Routes)
+API routes document
