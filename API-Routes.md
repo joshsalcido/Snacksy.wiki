@@ -4,8 +4,10 @@ Getting all Snacks
 ### Snacks
 Get Individual Snack
 > * GET `/api/Snacks/:id`
+
 Create a Snack
 > * POST `/api/Snacks`
+
 Update and Edit a Snack
 > * PUT `/api/Snacks/:id`
 Delete a Snack
