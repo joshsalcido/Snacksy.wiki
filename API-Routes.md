@@ -3,20 +3,20 @@ Getting all Snacks
 > * `GET /api/`
 ### Snacks
 Get Individual Snack
-> * GET /api/Snacks/:id
+> * `GET /api/Snacks/:id`
 Create a Snack
-> * POST /api/Snacks
+> * POST `/api/Snacks`
 Update and Edit a Snack
-> * PUT /api/Snacks/:id
+> * PUT `/api/Snacks/:id`
 Delete a Snack
-> * DELETE /api/Snacks/:id
+> * DELETE `/api/Snacks/:id`
 ### Reviews
-> * DELETE /api/reviews/:id
+> * DELETE `/api/reviews/:id`
 ### Shopping Cart
 Get shopping cart and all items inside it
-> * GET /api/shopping-cart
+> * GET `/api/shopping-cart`
 ### Shopping Cart-item
 Edit a shopping cart-item
-> * PUT /api/cart-item/:id
+> * PUT `/api/cart-item/:id`
 Delete a cart-item
-> * DELETE /api/cart-item/:id
+> * DELETE `/api/cart-item/:id`
