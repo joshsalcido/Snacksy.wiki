@@ -15,3 +15,19 @@ Logged in users will have access to their shopping cart. On this page, users can
 **User Profile Page**
 
 Logged in users will have access to their profile page. This page will display the user's account information, their snack listings (if they have any), a button that gives them an option to add a snack listing to sell on Snacksy, and any snack items they have favorited. 
+
+## /snacks/:snacks_id
+
+**Individual Snack Page**
+
+Users that are either logged in or logged out will have access to the library of snacks that are featured on the site. On this page, information regarding the details of the specific snacks will be displayed for the user to see. Details include a cover picture, title, description, category, and price. Users will have access to all snack information regardless of user authentication. 
+
+
+## /new-snack
+
+**Creating a new snack**
+
+Registered and logged-in users will have the ability to access the form to add new snacks to our database. When clicking on the link the user will be navigated to a form where they are required to fill out the requested demands in order to create their new desired snack, which all users will have the ability to see and interact with. 
+
+
+
