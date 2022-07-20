@@ -15,9 +15,16 @@ Delete a Snack
 > * DELETE `/api/Snacks/:id`
 
 # Reviews
-Post, Edit and Delete a review
+Get all reviews for snack
+> * GET `api/snacks/:snackid/reviews`
+
+Post a review
 > * POST `/api/reviews/:id`
+
+Edit a review
 > * PUT `/api/reviews/:id`
+
+Delete a review 
 > * DELETE `/api/reviews/:id`
 
 # Shopping Cart
