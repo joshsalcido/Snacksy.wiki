@@ -12,4 +12,6 @@ Logged in users will have access to their shopping cart. On this page, users can
 
 ## /profile
 
+**User Profile Page**
+
 Logged in users will have access to their profile page. This page will display the user's account information, their snack listings (if they have any), a button that gives them an option to add a snack listing to sell on Snacksy, and any snack items they have favorited. 
