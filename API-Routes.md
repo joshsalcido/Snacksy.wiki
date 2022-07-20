@@ -13,13 +13,25 @@ Update and Edit a Snack
 
 Delete a Snack
 > * DELETE `/api/Snacks/:id`
+
 # Reviews
 Edit and Delete a review
 > * PUT `/api/reviews/:id`
 > * DELETE `/api/reviews/:id`
+
 # Shopping Cart
 Get shopping cart and all items inside it
 > * GET `/api/shopping-cart`
+
+Edit shopping cart
+> * PUT `/api/shopping-cart`
+
+Post to shopping cart
+> * POST `/api/shopping-cart`
+
+Delete item from shopping cart
+> * DELETE `/api/shopping-cart`
+
 # Shopping Cart-item
 Edit a shopping cart-item
 > * PUT `/api/cart-item/:id`
