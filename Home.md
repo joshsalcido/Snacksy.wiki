@@ -8,3 +8,5 @@ Schema of the PostgreSQL Database
 
 ## [User Stories](https://github.com/joshsalcido/Snacksy/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
+
+## [State Shape](https://github.com/joshsalcido/Snacksy/wiki/State-Shape)
