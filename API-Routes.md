@@ -1,9 +1,9 @@
 ### Home Page
 Getting all Snacks
-> * `GET /api/`
+> * GET `/api/`
 ### Snacks
 Get Individual Snack
-> * `GET /api/Snacks/:id`
+> * GET `/api/Snacks/:id`
 Create a Snack
 > * POST `/api/Snacks`
 Update and Edit a Snack
