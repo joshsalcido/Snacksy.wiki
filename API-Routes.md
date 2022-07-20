@@ -1,6 +1,6 @@
 ### Home Page
 Getting all Snacks
-> * GET /api/
+> * `GET /api/`
 ### Snacks
 Get Individual Snack
 > * GET /api/Snacks/:id
