@@ -15,7 +15,8 @@ Delete a Snack
 > * DELETE `/api/Snacks/:id`
 
 # Reviews
-Edit and Delete a review
+Post, Edit and Delete a review
+> * POST `/api/reviews/:id`
 > * PUT `/api/reviews/:id`
 > * DELETE `/api/reviews/:id`
 
