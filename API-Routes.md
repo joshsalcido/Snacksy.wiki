@@ -10,9 +10,11 @@ Create a Snack
 
 Update and Edit a Snack
 > * PUT `/api/Snacks/:id`
+
 Delete a Snack
 > * DELETE `/api/Snacks/:id`
 ### Reviews
+> * PUT `/api/reviews/:id`
 > * DELETE `/api/reviews/:id`
 ### Shopping Cart
 Get shopping cart and all items inside it
