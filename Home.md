@@ -6,7 +6,7 @@
 List of features needed for the minimum viable product, MVP
 
 ## [Database Schema](https://github.com/joshsalcido/Snacksy/wiki/DataBase-Schema)
-Schema of the PostgreSQL Database 
+Schema of the SQLAlchemy Database 
 
 ## [User Stories](https://github.com/joshsalcido/Snacksy/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
